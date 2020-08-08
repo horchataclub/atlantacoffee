@@ -1,3 +1,22 @@
+# Atlanta Coffee - README
+## What is this?
+Atlanta Coffee is a collection of the best coffee shops to work from in Atlanta, GA. This is based on several key factors including:
+
+- WiFi Stability
+- Comfortable seating
+- Adequate workspace
+- Loudness levels
+- Geographic convenience
+- Aesthetically pleasing decor
+- Hours open for service
+- Dining options
+
+## Why was this built?
+The idea to build Atlanta Coffee came from my time spent working as a full-time freelancer. As anyone who works in tech, particularly as a freelancer, can attest to, changing up your work environment is crucial in order to maintaining your mental energy, drive, and focus. Coffee shops play a vital role in this regard since they offer a great balance of auditory and visual stimulii, caffeinated fuel to push through tough deadlines, and enough deskspace to not resemble, but feel familiar to an office setting.<br /><br />
+
+As a freelancer, especially in a new city, it can sometimes be a challenge knowing which coffee shop is the best option for you to get some quality work done. I built Atlanta Coffee as a guide for anyone in the Atlanta metro area looking for a comfortable coffee shop to get some work done. 
+
+### Default React App stuff Below
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts

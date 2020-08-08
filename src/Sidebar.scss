@@ -1,0 +1,13 @@
+$sidebarBg: #424242;
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 384px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: $sidebarBg;    
+}
