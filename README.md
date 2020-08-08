@@ -16,6 +16,10 @@ The idea to build Atlanta Coffee came from my time spent working as a full-time 
 
 As a freelancer, especially in a new city, it can sometimes be a challenge knowing which coffee shop is the best option for you to get some quality work done. I built Atlanta Coffee as a guide for anyone in the Atlanta metro area looking for a comfortable coffee shop to get some work done.
 
+## Design Approach
+This web-app is intended to be responsive down to mobile. Check the Figma project file for the most recent design updates:
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F2UR6ghIeSv55aLWyNqfFIX%2FAtlanta-Coffee%3Fnode-id%3D109%253A187&chrome=DOCUMENTATION" allowfullscreen></iframe>
+
 ### Default React App stuff Below
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
