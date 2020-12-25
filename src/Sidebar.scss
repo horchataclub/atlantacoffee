@@ -1,4 +1,4 @@
-$sidebarBg: #424242;
+$sidebarBg: #1A1A1A;
 
 .sidebar {
     position: fixed;
@@ -9,5 +9,6 @@ $sidebarBg: #424242;
     height: 100vh;
     display: flex;
     align-items: center;
-    background: $sidebarBg;    
+    background: $sidebarBg;
+    padding: 16px;    
 }
