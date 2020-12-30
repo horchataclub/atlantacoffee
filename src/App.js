@@ -2,7 +2,7 @@ import React from 'react';
 import Sidebar from './Sidebar';
 import { Map } from './Map';
 import './Sidebar.scss';
-import './App.css';
+import './App.scss';
 
 //current date
 const today = new Date();

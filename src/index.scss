@@ -1,0 +1,26 @@
+//global styles
+$neutral-03: #CCCCCC;
+$fancyFade: linear-gradient(214.75deg, #E148E4 17.48%, #E4AD48 83.48%);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  color: $neutral-03;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+input[type=submit] {
+  background: $fancyFade;
+}

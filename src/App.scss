@@ -2,14 +2,19 @@
   text-align: center;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
 footer {
   position: absolute;
   bottom: 0;
   right: 0;
   width: 100%;
   z-index: 10;
+}
+
+button {
+  padding: 8px;
+  transition: all .25s ease-in-out;
+
+  &:hover {
+    transform: scale(1.1);
+  }
 }

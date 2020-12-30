@@ -8,6 +8,7 @@ $sidebarBg: #1A1A1A;
     width: 384px;
     height: 100vh;
     display: flex;
+    flex-direction: column;
     align-items: center;
     background: $sidebarBg;
     padding: 16px;    
