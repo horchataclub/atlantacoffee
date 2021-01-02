@@ -1,3 +1,4 @@
+@import 'global.scss';
 $sidebarBg: #1A1A1A;
 
 .sidebar {
@@ -9,7 +10,19 @@ $sidebarBg: #1A1A1A;
     height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    text-align: left;
     background: $sidebarBg;
-    padding: 16px;    
+    padding: 16px;   
+    box-shadow: 0 16px 56px 24px rgba(0,0,0,.5);
+}
+
+.coffeeShops {
+    overflow: auto;
+}
+.coffeeShop {
+    display: flex;
+    flex-direction: column;    
+    background: #0c0c0c;
+    margin: 0 0 24px;
+    border-bottom: 1px solid $neutral-03;
 }
