@@ -21,10 +21,12 @@ class Sidebar extends React.Component {
         <div className='coffeeShop' key={key}>
           <h3>{shop.shopName}</h3>
           <address>
-            {shop.shopAddress}
+            {shop.shopStreetAddress}
             <div className='neighborhood'>{shop.neighborhood}</div>
           </address>
-          <div className='tel'>{shop.shopPhone}</div>
+          <div className='tel'>+1 {shop.shopPhone}</div>
+          <div className='shopDescription'>{shop.shopDescription}</div>
+          <a className='shopURL' href={shop.shopURL} target="_blank" rel="noreferrer">Go to There</a>
         </div>
       )
     })
@@ -33,9 +35,11 @@ class Sidebar extends React.Component {
   render() {
     return (
       <motion.div className="sidebar">
-        <h1>Atlanta Coffee</h1>
-        This is my sidebar menu!
-        Coffee shop list appears here.
+          <div className="header">
+          <h1>Atlanta Coffee</h1>
+            This is my sidebar menu!
+            Coffee shop list appears here.
+          </div>        
         <Contribute />
         <div className="coffeeShops">
             {this.state.shops}

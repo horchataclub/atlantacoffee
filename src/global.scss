@@ -4,11 +4,16 @@
 //brand styles
 $neutral-03: #CCCCCC;
 $fancyFade: linear-gradient(214.75deg, #E148E4 17.48%, #E4AD48 83.48%);
+$brickRed: #FF5656;
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+  }
+
+  a {
+      text-decoration: none;
   }
   
   body {
@@ -22,6 +27,23 @@ $fancyFade: linear-gradient(214.75deg, #E148E4 17.48%, #E4AD48 83.48%);
   address {
       font-style: normal;
   }
+
+  button, input[type=number], input[type=submit] {
+    -webkit-appearance: none;
+    border: none;
+  }
+
+  input[type=number]::-webkit-inner-spin-button,
+  input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+  }
+  button {
+    cursor: pointer;
+  }
+  button:hover {
+      cursor: pointer;
+  }
   
   .row {
     display: flex;
@@ -34,4 +56,4 @@ $fancyFade: linear-gradient(214.75deg, #E148E4 17.48%, #E4AD48 83.48%);
 
   h3 {
     letter-spacing: -1px;
-}
+    }

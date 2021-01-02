@@ -1,5 +1,5 @@
 @import 'global.scss';
-$sidebarBg: #1A1A1A;
+$sidebarBg: rgba(26,26,26,.8) ;
 
 .sidebar {
     position: fixed;
@@ -14,6 +14,14 @@ $sidebarBg: #1A1A1A;
     background: $sidebarBg;
     padding: 16px;   
     box-shadow: 0 16px 56px 24px rgba(0,0,0,.5);
+
+    .tel {
+        margin: 0 0 24px;
+    }
+}
+
+.header {
+    text-align: center;
 }
 
 .coffeeShops {
@@ -22,6 +30,39 @@ $sidebarBg: #1A1A1A;
 .coffeeShop {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
+    padding: 0 0 24px;
     margin: 0 0 24px;
     border-bottom: 1px solid $neutral-03;
+
+    .shopURL {        
+        color: $brickRed;
+        position: relative;
+        transition: color .16s ease-in-out;
+                
+        &:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 1px;
+            background: $brickRed;
+            transition: width .16s ease-in-out;
+        }
+        &:hover:after {
+            width: 100%;
+        }        
+    }
+
+    .shopDescription {
+        font-size: 14px;
+        margin: 0 0 24px;
+    }
+}
+
+input[type=submit] {
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
 }

@@ -15,6 +15,8 @@ class Contribute extends React.Component {
             shopURL: '',
             shopDescription: '',
             shopZip: '',
+            shopLong: '',
+            shopLat: '',
             submitText: 'Submit'
         };
         this.handleSubmit = this.handleSubmit.bind(this);
@@ -41,6 +43,8 @@ class Contribute extends React.Component {
             shopName: this.state.shopName,
             shopStreetAddress: this.state.shopAddress,
             neighborhood: this.state.neighborhood,
+            shopLong: this.state.shopLong,
+            shopLat: this.state.shopLat,
             timePosted: Date.now(),
         })                
         .then(function() {
@@ -50,7 +54,6 @@ class Contribute extends React.Component {
             console.error("Error writing document: ", error);
         })
     }
-
 
     //render the form
     render() {
@@ -74,12 +77,17 @@ class Contribute extends React.Component {
                             <option value="Oakhurst">Oakhurst</option>
                             <option value="Avondale Estates">Avondale Estates</option>
                             <option value="Decatur">Decatur</option>
-                        </select>
+                        </select> 
                     </label>
                     <input type="text" name="shopAddress" placeholder="Street Address" value={this.state.shopStreetAddress} onChange={(event) => this.handleChange('shopAddress', event)} />
-                    <input type="text" name="shopZip" placeholder="Zip" value={this.state.shopZip} onChange={(event) => this.handleChange('shopZip', event)} />
+                    <input type="text" name="shopZip" placeholder="Zip" maxLength="5" pattern="\d*" value={this.state.shopZip} onChange={(event) => this.handleChange('shopZip', event)} />
                     <input type="url" name="shopURL" placeholder="URL" value={this.state.shopURL} onChange={(event) => this.handleChange('shopURL', event)}  />
-                    <input type="tel" name="shopPhone" placeholder="(___) - ____" value={this.state.shopPhone} onChange={(event) => this.handleChange('shopPhone', event)} />                    
+                    <input type="tel" name="shopPhone" placeholder="(___) - ____" maxLength="10" value={this.state.shopPhone} onChange={(event) => this.handleChange('shopPhone', event)} />                    
+                    <div className="longLat">
+                        <input type="text" placeholder="Longitude" value={this.state.shopLong} onChange={(event) => this.handleChange('shopLong', event)} />
+                        <input type="text" placeholder="Latitude" value={this.state.shopLat} onChange={(event) => this.handleChange('shopLat', event)} />
+                    </div>                    
+                    <label htmlFor="shopDescription">What's great about this spot?</label>
                     <textarea rows="8" name="shopDescription" placeholder="Write a description..." value={this.state.shopDescription} onChange={(event) => this.handleChange('shopDescription', event)}></textarea>
                     <motion.input type="submit" value={this.state.submitText} />
                 </form>
