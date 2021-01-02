@@ -5,27 +5,43 @@ import firebase from "firebase";
 import {db} from "./firebase";
 import './Sidebar.scss';
 
-
-export function Sidebar() {    
-    //wait til component renders the "coffeeShops" div 
-    React.useEffect(
-        () => {
-            const coffeeShops = document.querySelector('.coffeeShops');
-            db.collection("locations").get().then(function(querySnapshot) {
-                querySnapshot.forEach(function(doc) {
-                    coffeeShops.innerHTML += "<div class='coffeeShop'><h3>"+doc.data().shopName+"</h3><address>"+doc.data().shopAddress+"<div class='neighborhood'>"+doc.data().neighborhood+"</div></address><div class='tel'>"+doc.data().shopPhone+"</div></div>";
-                });
-            });            
-        });
-        return (
-            <motion.div className="sidebar">            
-                <h1>Atlanta Coffee</h1>
-                This is my sidebar menu!
-                Coffee shop list appears here.           
-                <Contribute />
-                <div className="coffeeShops"></div>            
-            </motion.div>
-        )
+class Sidebar extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      shops: []
+    }
+  }
+  async componentDidMount() {
+    const snapshot = await db.collection("locations").get();
+    const shops = snapshot.docs.map((shopData, key) => {
+      const shop = shopData.data();
+      console.log('shop', shop);
+      return (
+        <div className='coffeeShop' key={key}>
+          <h3>{shop.shopName}</h3>
+          <address>
+            {shop.shopAddress}
+            <div className='neighborhood'>{shop.neighborhood}</div>
+          </address>
+          <div className='tel'>{shop.shopPhone}</div>
+        </div>
+      )
+    })
+    this.setState({shops: shops});
+  }
+  render() {
+    return (
+      <motion.div className="sidebar">
+        <h1>Atlanta Coffee</h1>
+        This is my sidebar menu!
+        Coffee shop list appears here.
+        <Contribute />
+        <div className="coffeeShops">
+            {this.state.shops}
+        </div>
+      </motion.div>
+    )
+  }
 }
-
 export default Sidebar;

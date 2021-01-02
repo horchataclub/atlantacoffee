@@ -21,13 +21,16 @@ class Contribute extends React.Component {
         this.handleChange = this.handleChange.bind(this);
     }
 
-    handleChange(event) {
-        this.setState({ value: event.target.value })
+    handleChange(name, event) {
+        console.log(event);
+        this.setState({ [name]: event.target.value })
     }
 
     handleSubmit(event) {      
         event.preventDefault();
         const db = firebase.firestore();
+
+        console.log(this.state);
 
         // write to firestore db      
         db.collection("locations").add({            
@@ -37,6 +40,8 @@ class Contribute extends React.Component {
             shopZip: this.state.shopZip,
             shopName: this.state.shopName,
             shopStreetAddress: this.state.shopAddress,
+            neighborhood: this.state.neighborhood,
+            timePosted: Date.now(),
         })                
         .then(function() {
             console.log("Document successfully written!");
@@ -53,10 +58,10 @@ class Contribute extends React.Component {
             <div className="contribute">
                 <h1>Add a new location</h1>
                 <form className="contributeForm" onSubmit={this.handleSubmit}>
-                    <input type="text" className="shopName" name="shopName" placeholder="Coffee Shop Name" value="" onChange={this.handleChange} />
+                    <input type="text" className="shopName" name="shopName" placeholder="Coffee Shop Name" value={this.state.shopName} onChange={(event) => this.handleChange('shopName', event)} />
                     <label>
                         Choose a neighborhood:
-                        <select className="neighborhood" name="neighborhood" value={this.state.neighborhood} onChange={this.handleChange}>
+                        <select className="neighborhood" name="neighborhood" value={this.state.neighborhood} onChange={(event) => this.handleChange('neighborhood', event)}>
                             <option value="Midtown">Midtown</option>
                             <option value="West Midtown">West Midtown</option>
                             <option value="Old Fourth Ward">Old Fourth Ward</option>                    
@@ -71,11 +76,11 @@ class Contribute extends React.Component {
                             <option value="Decatur">Decatur</option>
                         </select>
                     </label>
-                    <input type="text" name="shopAddress" placeholder="Street Address" value={this.setState.shopStreetAddress} onChange={this.handleChange} />
-                    <input type="text" name="shopZip" placeholder="Zip" value={this.setState.shopZip} onChange={this.handleChange} />
-                    <input type="url" name="shopURL" placeholder="URL" value={this.setState.shopURL} onChange={this.handleChange} />
-                    <input type="tel" placeholder="(___) - ____" value={this.setState.shopPhone} onChange={this.handleChange} />                    
-                    <textarea rows="8" name="shopDescription" placeholder="Write a description..." value={this.state.shopDescription} onChange={this.handleChange}></textarea>
+                    <input type="text" name="shopAddress" placeholder="Street Address" value={this.state.shopStreetAddress} onChange={(event) => this.handleChange('shopAddress', event)} />
+                    <input type="text" name="shopZip" placeholder="Zip" value={this.state.shopZip} onChange={(event) => this.handleChange('shopZip', event)} />
+                    <input type="url" name="shopURL" placeholder="URL" value={this.state.shopURL} onChange={(event) => this.handleChange('shopURL', event)}  />
+                    <input type="tel" name="shopPhone" placeholder="(___) - ____" value={this.state.shopPhone} onChange={(event) => this.handleChange('shopPhone', event)} />                    
+                    <textarea rows="8" name="shopDescription" placeholder="Write a description..." value={this.state.shopDescription} onChange={(event) => this.handleChange('shopDescription', event)}></textarea>
                     <motion.input type="submit" value={this.state.submitText} />
                 </form>
             </div>           
