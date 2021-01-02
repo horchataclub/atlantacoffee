@@ -14,42 +14,33 @@ class Contribute extends React.Component {
             shopAddress: '',
             shopURL: '',
             shopDescription: '',
-            shopZip: '',            
+            shopZip: '',
+            submitText: 'Submit'
         };
         this.handleSubmit = this.handleSubmit.bind(this);
         this.handleChange = this.handleChange.bind(this);
     }
+
     handleChange(event) {
         this.setState({ value: event.target.value })
     }
 
-    handleSubmit(event) {        
+    handleSubmit(event) {      
         event.preventDefault();
         const db = firebase.firestore();
-        db.settings({
-          timestampsInSnapshots: true
-        });
 
-        // Add a new document in collection "cities"        
-        db.collection("locations").add({
-            shopName: this.state.shopName,
+        // write to firestore db      
+        db.collection("locations").add({            
             shopPhone: this.state.shopPhone,
-            shopStreetAddress: this.state.shopAddress,
             shopURL: this.state.shopURL,
             shopDescription: this.state.shopDescription,
             shopZip: this.state.shopZip,
-        })
-        // this.setState({
-        //     shopName: '',
-        //     shopPhone: '',
-        //     shopAddress: '',
-        //     shopURL: '',
-        //     shopDescription: '',
-        //     shopZip: '',     
-        // })
+            shopName: this.state.shopName,
+            shopStreetAddress: this.state.shopAddress,
+        })                
         .then(function() {
             console.log("Document successfully written!");
-        })
+        }) 
         .catch(function(error) {
             console.error("Error writing document: ", error);
         })
@@ -60,12 +51,12 @@ class Contribute extends React.Component {
     render() {
         return (
             <div className="contribute">
-                <h1>Add a Location</h1>
-                <form onSubmit={this.handleSubmit}>
-                    <input type="text" className="shopName" placeholder="Coffee Shop Name" value={this.setState.shopName} />
+                <h1>Add a new location</h1>
+                <form className="contributeForm" onSubmit={this.handleSubmit}>
+                    <input type="text" className="shopName" name="shopName" placeholder="Coffee Shop Name" value="" onChange={this.handleChange} />
                     <label>
                         Choose a neighborhood:
-                        <select className="neighborhood" name="neighborhood" value={this.neighborhood} onChange={this.handleChange}>
+                        <select className="neighborhood" name="neighborhood" value={this.state.neighborhood} onChange={this.handleChange}>
                             <option value="Midtown">Midtown</option>
                             <option value="West Midtown">West Midtown</option>
                             <option value="Old Fourth Ward">Old Fourth Ward</option>                    
@@ -77,15 +68,15 @@ class Contribute extends React.Component {
                             <option value="Kirkwood">Kirkwood</option>
                             <option value="Oakhurst">Oakhurst</option>
                             <option value="Avondale Estates">Avondale Estates</option>
-                            <option value={this.setState.shop}>Decatur</option>
+                            <option value="Decatur">Decatur</option>
                         </select>
                     </label>
-                    <input type="text" name="shopAddress" placeholder="Street Address" value={this.setState.shopAddress} />
-                    <input type="text" name="shopZip" placeholder="Zip" value={this.setState.shopZip} />
-                    <input type="url" name="shopURL" placeholder="URL" value={this.setState.shopURL} />
-                    <input type="tel" name="shopPhone" placeholder="(___) - ____" value={this.setState.shopPhone} />                    
-                    <textarea rows="8" name="shopDescription" placeholder="Write a description..." value={this.setState.shopDescription} ></textarea>
-                    <motion.input type="submit" value="Submit" />           
+                    <input type="text" name="shopAddress" placeholder="Street Address" value={this.setState.shopStreetAddress} onChange={this.handleChange} />
+                    <input type="text" name="shopZip" placeholder="Zip" value={this.setState.shopZip} onChange={this.handleChange} />
+                    <input type="url" name="shopURL" placeholder="URL" value={this.setState.shopURL} onChange={this.handleChange} />
+                    <input type="tel" placeholder="(___) - ____" value={this.setState.shopPhone} onChange={this.handleChange} />                    
+                    <textarea rows="8" name="shopDescription" placeholder="Write a description..." value={this.state.shopDescription} onChange={this.handleChange}></textarea>
+                    <motion.input type="submit" value={this.state.submitText} />
                 </form>
             </div>           
         )

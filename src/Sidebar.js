@@ -13,7 +13,7 @@ export function Sidebar() {
             const coffeeShops = document.querySelector('.coffeeShops');
             db.collection("locations").get().then(function(querySnapshot) {
                 querySnapshot.forEach(function(doc) {
-                    coffeeShops.innerHTML += "<div class='coffeeShop'><h3>"+doc.data().shopName+"</h3><address>"+doc.data().shopAddress+"<div class='neighborhood'>"+doc.data().neighborhood+"</div></address></div>";
+                    coffeeShops.innerHTML += "<div class='coffeeShop'><h3>"+doc.data().shopName+"</h3><address>"+doc.data().shopAddress+"<div class='neighborhood'>"+doc.data().neighborhood+"</div></address><div class='tel'>"+doc.data().shopPhone+"</div></div>";
                 });
             });            
         });

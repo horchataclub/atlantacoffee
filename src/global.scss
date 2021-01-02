@@ -18,6 +18,10 @@ $fancyFade: linear-gradient(214.75deg, #E148E4 17.48%, #E4AD48 83.48%);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  address {
+      font-style: normal;
+  }
   
   .row {
     display: flex;
