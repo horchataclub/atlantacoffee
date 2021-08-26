@@ -1,8 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Contribute from './Contribute';
-import firebase from "firebase";
-import {db} from "./firebase";
+import { db } from "./firebase";
 import './Sidebar.scss';
 
 class Sidebar extends React.Component {
@@ -16,6 +15,7 @@ class Sidebar extends React.Component {
     const snapshot = await db.collection("locations").get();
     const shops = snapshot.docs.map((shopData, key) => {
       const shop = shopData.data();
+
       console.log('shop', shop);
       return (
         <div className='coffeeShop' key={key}>

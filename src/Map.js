@@ -25,6 +25,13 @@ class Map extends React.Component {
             pitch: this.state.pitch,
             bearing: this.state.bearing
         });
+        map.addControl(new mapboxgl.GeolocateControl({
+            positionOptions: {
+                enableHighAccuracy: true
+            },
+            trackUserLocation: true,
+            showUserHeading: true
+        }));
         map.on('move', () => {
             this.setState({
                 lng: map.getCenter().lng.toFixed(4),

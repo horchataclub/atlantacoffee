@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from "framer-motion";
 import firebase from "firebase";
-import {db} from "./firebase";
 import "./Contribute.scss";
 
 class Contribute extends React.Component {
