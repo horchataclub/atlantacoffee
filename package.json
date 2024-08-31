@@ -9,16 +9,15 @@
     "firebase": "^8.2.1",
     "framer-motion": "^2.9.5",
     "mapbox-gl": "^1.11.1",
-    "node-sass": "^4.14.1",
     "react": "^16.13.1",
     "react-breakpoints": "^3.0.3",
     "react-dom": "^16.13.1",
     "react-router-dom": "^5.2.0",
     "react-scripts": "^4.0.1",
-    "sass": "^1.26.10"
+    "sass": "^1.77.8"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "react-scripts --openssl-legacy-provider start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
