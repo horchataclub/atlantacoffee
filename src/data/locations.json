@@ -1,0 +1,114 @@
+{
+  "coffeeShops": [
+    {
+      "id": "cs001",
+      "name": "Banjo Coffee Co.",
+      "address": "38 N. Avondale Rd, Avondale Estates, GA 30002",
+      "website": "https://www.banjocoffee.com/",
+      "phone": "(404) 748-1837",
+      "photoURL": "https://images.squarespace-cdn.com/content/v1/595e66cf1b631bb9614fb09e/c83a65c9-a465-47f4-9e24-5bc0214568fd/bar+pic.jpg",
+      "googleMapsUrl": "https://www.google.com/maps/place/banjo+coffee/data=!4m2!3m1!1s0x88f507600cc7031f:0xdd856bbedd1208d2",
+      "location": {
+        "latitude": 33.7709,
+        "longitude": -84.2641
+      },
+      "openingHours": {
+        "monday": "7:00 AM - 4:00 PM",
+        "tuesday": "7:00 AM - 4:00 PM",
+        "wednesday": "7:00 AM - 4:00 PM",
+        "thursday": "7:00 AM - 4:00 PM",
+        "friday": "7:00 AM - 4:00 PM",
+        "saturday": "7:00 AM - 4:00 PM",
+        "sunday": "8:00 AM - 4:00 PM"
+      }
+    },
+    {
+      "id": "cs002",
+      "name": "Opo Coffee",
+      "address": "314 E. Howard Avenue, Decatur, GA 30030",
+      "website": "https://opocoffee.com/",
+      "phone": "(770) 676-2739",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Opo+Coffee/data=!4m2!3m1!1s0x88f5070f20251c21:0xbb555a01efa96125",
+      "location": {
+        "latitude": 33.772049,
+        "longitude": -84.2921318
+      },
+      "openingHours": {
+        "monday": "6:30 AM - 8:00 PM",
+        "tuesday": "6:30 AM - 8:00 PM",
+        "wednesday": "6:30 AM - 8:00 PM",
+        "thursday": "6:30 AM - 8:00 PM",
+        "friday": "6:30 AM - 8:00 PM",
+        "saturday": "6:30 AM - 8:00 PM",
+        "sunday": "8:00 AM - 5:00 PM"
+      }
+    },
+    {
+      "id": "cs003",
+      "name": "The Reading Room",
+      "address": "429 Church Street, Decatur, GA 30030",
+      "website": "https://thereadingroomatl.com/",
+      "phone": "(404) 855-5653",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/The+Reading+Room/data=!4m2!3m1!1s0x88f5074c78d1cd63:0x369072c47354579d",
+      "location": {
+        "latitude": 33.7751436,
+        "longitude": -84.2947751
+      },
+      "openingHours": {
+        "monday": "7:30 AM - 5:00 PM",
+        "tuesday": "7:30 AM - 5:00 PM",
+        "wednesday": "7:30 AM - 5:00 PM",
+        "thursday": "7:30 AM - 10:00 PM",
+        "friday": "7:30 AM - 10:00 PM",
+        "saturday": "8:00 AM - 10:00 PM",
+        "sunday": "8:00 AM - 5:00 PM"
+      }
+    },
+    {
+      "id": "cs004",
+      "name": "Taproom Coffee",
+      "address": "1963 Hosea L. Williams Dr. SE, Suite R106, Atlanta, GA 30317",
+      "website": "https://www.taproomcoffee.com/",
+      "phone": "(404) 464-5435",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Taproom+Coffee/data=!4m2!3m1!1s0x88f5013272147b7f:0xddfac620195d452a",
+      "location": {
+        "latitude": 33.7515784,
+        "longitude": -84.3232086
+      },
+      "openingHours": {
+        "monday": "6:30 AM - 7:00 PM",
+        "tuesday": "6:30 AM - 7:00 PM",
+        "wednesday": "6:30 AM - 7:00 PM",
+        "thursday": "6:30 AM - 7:00 PM",
+        "friday": "6:30 AM - 7:00 PM",
+        "saturday": "7:30 AM - 7:00 PM",
+        "sunday": "7:30 AM - 7:00 PM"
+      }
+    },
+    {
+      "id": "cs005",
+      "name": "PERC Coffee (East Lake)",
+      "address": "2380 Hosea L. Williams Dr. NE, Atlanta, GA 30317",
+      "website": "https://perccoffee.com/",
+      "phone": "(404) 975-3777",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/PERC/data=!4m2!3m1!1s0x88f501f8ac43555b:0x96a852747224b4d2",
+      "location": {
+        "latitude": 33.7512893,
+        "longitude": -84.3093726
+      },
+      "openingHours": {
+        "monday": "7:00 AM - 6:00 PM",
+        "tuesday": "7:00 AM - 6:00 PM",
+        "wednesday": "7:00 AM - 6:00 PM",
+        "thursday": "7:00 AM - 6:00 PM",
+        "friday": "7:00 AM - 6:00 PM",
+        "saturday": "7:00 AM - 6:00 PM",
+        "sunday": "7:00 AM - 6:00 PM"
+      }
+    }
+  ]
+}

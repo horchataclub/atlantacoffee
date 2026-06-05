@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@source "./**/*.{js,jsx}";
+@source "../public/index.html";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-neutral-03: #cccccc;
+  --color-brick-red: #ff5656;
+  --color-background: #1D1D1D;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--color-neutral-03);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  button,
+  input[type="number"],
+  input[type="submit"] {
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  h3 {
+    letter-spacing: -1px;
+  }
+}
+
+@layer components {
+  .btn-gradient {
+    background: linear-gradient(214.75deg, #e148e4 17.48%, #e4ad48 83.48%);
+  }
+}
