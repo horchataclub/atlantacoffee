@@ -3,9 +3,10 @@ export default function Footer() {
   const year = today.getFullYear();
 
   return (
-    <footer className="border-t border-neutral-03/20 px-4 py-3 text-sm">
+    <footer className="absolute bottom-0 right-0 border-neutral-03/20 px-4 py-3 text-sm">
       <div>
         Copyright &copy; {year}{" "}
+        <nav>
         <a
           href="http://www.horchataclub.com"
           target="_blank"
@@ -18,6 +19,7 @@ export default function Footer() {
         <a href="/" className="underline hover:text-white">
           Contribute
         </a>
+        </nav>        
       </div>
     </footer>
   );

@@ -28,7 +28,7 @@
       "address": "314 E. Howard Avenue, Decatur, GA 30030",
       "website": "https://opocoffee.com/",
       "phone": "(770) 676-2739",
-      "photoURL": null,
+      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFfGIbMfBw0JE61_Ukst2usY0uCav7hw4v3d7dF-XidsEF-57EKwGO2A7ugnLOt9Uqg8-YSrLdCgJhLsrH-iHrZI6nUsuVFe3MEzeDQfjJMx6mIFBF3EFzhp-ZiErFldqr2SEVJmLYKlk6d=w408-h563-k-no",
       "googleMapsUrl": "https://www.google.com/maps/place/Opo+Coffee/data=!4m2!3m1!1s0x88f5070f20251c21:0xbb555a01efa96125",
       "location": {
         "latitude": 33.772049,
@@ -50,7 +50,7 @@
       "address": "429 Church Street, Decatur, GA 30030",
       "website": "https://thereadingroomatl.com/",
       "phone": "(404) 855-5653",
-      "photoURL": null,
+      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGTLp7iB2JOFq_g3aYoO1BcSbhysDSE8Fx1Aegp77zyMdpsBJ7A8ydpf2ivYZhinWWQzsuwR860h5EX1wh81S5gULqYrRb9Nfrd95TTzFqkuzpqQ1jDu8PLyKTTljnSJXGVIKRh0ZVAn2P3=w408-h319-k-no",
       "googleMapsUrl": "https://www.google.com/maps/place/The+Reading+Room/data=!4m2!3m1!1s0x88f5074c78d1cd63:0x369072c47354579d",
       "location": {
         "latitude": 33.7751436,
@@ -72,7 +72,7 @@
       "address": "1963 Hosea L. Williams Dr. SE, Suite R106, Atlanta, GA 30317",
       "website": "https://www.taproomcoffee.com/",
       "phone": "(404) 464-5435",
-      "photoURL": null,
+      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEKnB40DdSuQFXZzNk-zOTXrvthSahMobMkhz0-JZiG1P2xwGkMnIH_u_IFn2kyjFuho9_1fBcGL9MCUyceZWpwvwD239mCsgegTK_-lp8oBNmpc2Qwj27rQ7iBY20TtFP7PPnQ0pk3Kdo=w408-h272-k-no",
       "googleMapsUrl": "https://www.google.com/maps/place/Taproom+Coffee/data=!4m2!3m1!1s0x88f5013272147b7f:0xddfac620195d452a",
       "location": {
         "latitude": 33.7515784,
@@ -108,6 +108,94 @@
         "friday": "7:00 AM - 6:00 PM",
         "saturday": "7:00 AM - 6:00 PM",
         "sunday": "7:00 AM - 6:00 PM"
+      }
+    },
+    {
+      "id": "cs006",
+      "name": "Dancing Goats Coffee (Ponce City Market)",
+      "address": "650 North Ave NE, Atlanta, GA 30308",
+      "website": "https://www.dancinggoats.com/",
+      "phone": "(404) 874-0370",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Dancing+Goats+Ponce+City+Market/data=!4m2!3m1!1s0x88f50411001ea81b:0x8e73719e3b49d9c2",
+      "location": {
+        "latitude": 33.7715128,
+        "longitude": -84.367403
+      },
+      "openingHours": {
+        "monday": "6:30 AM - 7:00 PM",
+        "tuesday": "6:30 AM - 7:00 PM",
+        "wednesday": "6:30 AM - 7:00 PM",
+        "thursday": "6:30 AM - 7:00 PM",
+        "friday": "6:30 AM - 7:00 PM",
+        "saturday": "7:00 AM - 7:00 PM",
+        "sunday": "7:00 AM - 7:00 PM"
+      }
+    },
+    {
+      "id": "cs007",
+      "name": "Joe's Coffeehouse EAV",
+      "address": "510 Flat Shoals Ave SE, Atlanta, GA 30316",
+      "website": "https://www.joescoffeehouseeav.com/",
+      "phone": "(404) 521-1122",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Joe's+Coffeehouse+EAV/data=!4m2!3m1!1s0x88f5015b64585a5f:0x9fc36ed2af89d26c",
+      "location": {
+        "latitude": 33.7403697,
+        "longitude": -84.3454548
+      },
+      "openingHours": {
+        "monday": "8:00 AM - 9:00 PM",
+        "tuesday": "8:00 AM - 7:00 PM",
+        "wednesday": "8:00 AM - 7:00 PM",
+        "thursday": "8:00 AM - 7:00 PM",
+        "friday": "8:00 AM - 7:00 PM",
+        "saturday": "8:00 AM - 7:00 PM",
+        "sunday": "8:00 AM - 7:00 PM"
+      }
+    },
+    {
+      "id": "cs008",
+      "name": "Buteco (Grant Park / The Beacon)",
+      "address": "1039 Grant Street SE, Suite C10, Atlanta, GA 30315",
+      "website": "https://www.butecoatlanta.com/",
+      "phone": "(404) 963-2929",
+      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFCTUlI9JfNfMrcF5n7ZpzkLAiiei9-ubSuyPyHUt9PIM7hAD2z_hiBX68AERpSoZ9BA0rltu4MfVXU3dYktpDGMZ-sNoLDRzfDZMxufdqr93IUfAxqwq8pkNbI6wB55ORkngUS=w408-h322-k-no",
+      "googleMapsUrl": "https://www.google.com/maps/place/Buteco/data=!4m2!3m1!1s0x88f50367a1e82a4f:0xe64f0012457c6c6",
+      "location": {
+        "latitude": 33.7250612,
+        "longitude": -84.3770603
+      },
+      "openingHours": {
+        "monday": "Closed",
+        "tuesday": "11:00 AM - 11:00 PM",
+        "wednesday": "11:00 AM - 11:00 PM",
+        "thursday": "11:00 AM - 11:00 PM",
+        "friday": "11:00 AM - 12:00 AM",
+        "saturday": "11:00 AM - 12:00 AM",
+        "sunday": "9:00 AM - 4:00 PM"
+      }
+    },
+    {
+      "id": "cs009",
+      "name": "Dancing Goats Coffee (Midtown)",
+      "address": "33 Peachtree Pl NE, Suite 9, Atlanta, GA 30309",
+      "website": "https://www.dancinggoats.com/",
+      "phone": "(404) 600-6547",
+      "photoURL": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Dancing+Goats+Midtown/data=!4m2!3m1!1s0x88f50467f60991b1:0xa2555c058627370d",
+      "location": {
+        "latitude": 33.7804277,
+        "longitude": -84.3868304
+      },
+      "openingHours": {
+        "monday": "6:30 AM - 7:00 PM",
+        "tuesday": "6:30 AM - 7:00 PM",
+        "wednesday": "6:30 AM - 7:00 PM",
+        "thursday": "6:30 AM - 7:00 PM",
+        "friday": "6:30 AM - 7:00 PM",
+        "saturday": "7:00 AM - 7:00 PM",
+        "sunday": "7:00 AM - 7:00 PM"
       }
     }
   ]

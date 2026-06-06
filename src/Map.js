@@ -20,6 +20,7 @@ class Map extends React.Component {
     this.mapContainer = React.createRef();
     this.map = null;
     this.geolocate = null;
+    this.markers = {};
     this.state = {
       error: this.getInitialError(),
     };
@@ -88,11 +89,16 @@ class Map extends React.Component {
               : ""),
         );
 
-        new mapboxgl.Marker({ color: "#6f4e37" })
+        const marker = new mapboxgl.Marker({ color: "#6f4e37" })
           .setLngLat(lngLat)
           .setPopup(popup)
           .addTo(this.map);
+
+        this.markers[shop.id] = marker;
       });
+
+      // If a shop was selected before the map finished loading, center it now.
+      this.focusSelectedShop();
     });
 
     this.map.on("error", (e) => {
@@ -104,6 +110,43 @@ class Map extends React.Component {
     });
   }
 
+  componentDidUpdate(prevProps) {
+    if (this.props.selectionToken !== prevProps.selectionToken) {
+      this.focusSelectedShop();
+    }
+  }
+
+  // Center the map on the currently selected shop and open its popup.
+  focusSelectedShop() {
+    const { selectedShop } = this.props;
+    if (!this.map || !selectedShop || !selectedShop.location) {
+      return;
+    }
+
+    const { longitude, latitude } = selectedShop.location;
+    this.map.flyTo({
+      center: [longitude, latitude],
+      zoom: 15,
+      essential: true,
+    });
+
+    const marker = this.markers[selectedShop.id];
+    if (!marker) return;
+
+    // Close any other open popups, then open the selected shop's popup.
+    Object.values(this.markers).forEach((m) => {
+      const popup = m.getPopup();
+      if (m !== marker && popup && popup.isOpen()) {
+        m.togglePopup();
+      }
+    });
+
+    const selectedPopup = marker.getPopup();
+    if (selectedPopup && !selectedPopup.isOpen()) {
+      marker.togglePopup();
+    }
+  }
+
   componentWillUnmount() {
     if (this.map) {
       this.map.remove();
@@ -112,13 +155,13 @@ class Map extends React.Component {
 
   render() {
     return (
-      <div className="relative w-3/4 flex-1 min-h-0">
+      <div id="mapContainer" className="relative top-0 right-0 w-full min-h-screen flex-1 p-8 ">
         {this.state.error && (
-          <div className="absolute top-4 left-4 z-10 max-w-sm rounded bg-brick-red/90 px-3 py-2 text-sm text-white">
+          <div className="fixed top-0 left-0 w-full h-full flex items-center justify-center rounded bg-brick-red/90 px-3 py-2 text-sm text-white">
             {this.state.error}
           </div>
         )}
-        <div ref={this.mapContainer} className="absolute inset-0" />
+        <div id="map" ref={this.mapContainer} className="fixed top-0 right-0 w-full h-full rounded-md shadow-xl mobile:w-full mobile:h-full mobile:relative" />
       </div>
     );
   }
