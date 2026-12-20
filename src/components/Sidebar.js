@@ -43,7 +43,7 @@ export default function Sidebar({ onSelectShop, view, onViewChange, scrollTarget
             </p>
           </header>
 
-          <div className="flex w-full items-center justify-between pb-4">
+          <div className="flex w-full items-center justify-between pb-4 mobile:pt-4">
             
             <ViewToggle view={view} onChange={onViewChange} />
           </div>

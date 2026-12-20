@@ -4,7 +4,7 @@ export default function Footer() {
   const linkClass = "transition-colors duration-150 hover:text-white active:text-white/60";
 
   return (
-    <footer className="px-8 py-4 text-sm flex shrink-0 flex-row justify-between w-full">
+    <footer className="px-8 py-4 text-sm flex shrink-0 flex-row justify-between w-full mobile:flex-col mobile:gap-1">
       <cite className="not-italic">
       Copyright &copy; {year}
       <a
