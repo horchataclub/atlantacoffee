@@ -41,7 +41,17 @@ export default function LocationCard({ shop, onSelect }) {
       </div>
 
       <div className="relative">
-        <div className="absolute top-0 right-0 rounded-lg border border-border px-2 py-1.5 text-xs font-medium text-[#969ca4]">
+        <div
+          className={`absolute top-0 right-0 flex items-center gap-1.5 text-xs font-semibold ${
+            open ? "text-[#e9eaec]" : "text-status-closed"
+          }`}
+        >
+          <span
+            aria-hidden="true"
+            className={`size-[7px] rounded-full ${
+              open ? "bg-status-open" : "bg-status-closed"
+            }`}
+          />
           {open ? "Open" : "Closed"}
         </div>
         <h3 className="text-xs font-semibold tracking-tight text-[#e9eaec]">
