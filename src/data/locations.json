@@ -6,7 +6,7 @@
       "address": "38 N. Avondale Rd, Avondale Estates, GA 30002",
       "website": "https://www.banjocoffee.com/",
       "phone": "(404) 748-1837",
-      "photoURL": "https://images.squarespace-cdn.com/content/v1/595e66cf1b631bb9614fb09e/c83a65c9-a465-47f4-9e24-5bc0214568fd/bar+pic.jpg",
+      "photoURL": "/shops/cs001.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/banjo+coffee/data=!4m2!3m1!1s0x88f507600cc7031f:0xdd856bbedd1208d2",
       "location": {
         "latitude": 33.7709,
@@ -20,6 +20,13 @@
         "friday": "7:00 AM - 4:00 PM",
         "saturday": "7:00 AM - 4:00 PM",
         "sunday": "8:00 AM - 4:00 PM"
+      },
+      "ratings": {
+        "wifi": 4,
+        "noise": 3,
+        "comfort": 3,
+        "outlets": 3,
+        "density": 3
       }
     },
     {
@@ -28,7 +35,7 @@
       "address": "314 E. Howard Avenue, Decatur, GA 30030",
       "website": "https://opocoffee.com/",
       "phone": "(770) 676-2739",
-      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFfGIbMfBw0JE61_Ukst2usY0uCav7hw4v3d7dF-XidsEF-57EKwGO2A7ugnLOt9Uqg8-YSrLdCgJhLsrH-iHrZI6nUsuVFe3MEzeDQfjJMx6mIFBF3EFzhp-ZiErFldqr2SEVJmLYKlk6d=w408-h563-k-no",
+      "photoURL": "/shops/cs002.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/Opo+Coffee/data=!4m2!3m1!1s0x88f5070f20251c21:0xbb555a01efa96125",
       "location": {
         "latitude": 33.772049,
@@ -42,6 +49,13 @@
         "friday": "6:30 AM - 8:00 PM",
         "saturday": "6:30 AM - 8:00 PM",
         "sunday": "8:00 AM - 5:00 PM"
+      },
+      "ratings": {
+        "wifi": 4,
+        "noise": 3,
+        "comfort": 4,
+        "outlets": 4,
+        "density": 3
       }
     },
     {
@@ -50,7 +64,7 @@
       "address": "429 Church Street, Decatur, GA 30030",
       "website": "https://thereadingroomatl.com/",
       "phone": "(404) 855-5653",
-      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGTLp7iB2JOFq_g3aYoO1BcSbhysDSE8Fx1Aegp77zyMdpsBJ7A8ydpf2ivYZhinWWQzsuwR860h5EX1wh81S5gULqYrRb9Nfrd95TTzFqkuzpqQ1jDu8PLyKTTljnSJXGVIKRh0ZVAn2P3=w408-h319-k-no",
+      "photoURL": "/shops/cs003.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/The+Reading+Room/data=!4m2!3m1!1s0x88f5074c78d1cd63:0x369072c47354579d",
       "location": {
         "latitude": 33.7751436,
@@ -64,6 +78,13 @@
         "friday": "7:30 AM - 10:00 PM",
         "saturday": "8:00 AM - 10:00 PM",
         "sunday": "8:00 AM - 5:00 PM"
+      },
+      "ratings": {
+        "wifi": 3,
+        "noise": 3,
+        "comfort": 2,
+        "outlets": 2,
+        "density": 2
       }
     },
     {
@@ -72,7 +93,7 @@
       "address": "1963 Hosea L. Williams Dr. SE, Suite R106, Atlanta, GA 30317",
       "website": "https://www.taproomcoffee.com/",
       "phone": "(404) 464-5435",
-      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEKnB40DdSuQFXZzNk-zOTXrvthSahMobMkhz0-JZiG1P2xwGkMnIH_u_IFn2kyjFuho9_1fBcGL9MCUyceZWpwvwD239mCsgegTK_-lp8oBNmpc2Qwj27rQ7iBY20TtFP7PPnQ0pk3Kdo=w408-h272-k-no",
+      "photoURL": "/shops/cs004.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/Taproom+Coffee/data=!4m2!3m1!1s0x88f5013272147b7f:0xddfac620195d452a",
       "location": {
         "latitude": 33.7515784,
@@ -86,6 +107,13 @@
         "friday": "6:30 AM - 7:00 PM",
         "saturday": "7:30 AM - 7:00 PM",
         "sunday": "7:30 AM - 7:00 PM"
+      },
+      "ratings": {
+        "wifi": 5,
+        "noise": 5,
+        "comfort": 5,
+        "outlets": 5,
+        "density": 5
       }
     },
     {
@@ -94,7 +122,7 @@
       "address": "2380 Hosea L. Williams Dr. NE, Atlanta, GA 30317",
       "website": "https://perccoffee.com/",
       "phone": "(404) 975-3777",
-      "photoURL": null,
+      "photoURL": "/shops/cs005.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/PERC/data=!4m2!3m1!1s0x88f501f8ac43555b:0x96a852747224b4d2",
       "location": {
         "latitude": 33.7512893,
@@ -108,6 +136,13 @@
         "friday": "7:00 AM - 6:00 PM",
         "saturday": "7:00 AM - 6:00 PM",
         "sunday": "7:00 AM - 6:00 PM"
+      },
+      "ratings": {
+        "wifi": 3,
+        "noise": 3,
+        "comfort": 3,
+        "outlets": 3,
+        "density": 3
       }
     },
     {
@@ -116,7 +151,7 @@
       "address": "650 North Ave NE, Atlanta, GA 30308",
       "website": "https://www.dancinggoats.com/",
       "phone": "(404) 874-0370",
-      "photoURL": null,
+      "photoURL": "/shops/cs006.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/Dancing+Goats+Ponce+City+Market/data=!4m2!3m1!1s0x88f50411001ea81b:0x8e73719e3b49d9c2",
       "location": {
         "latitude": 33.7715128,
@@ -130,6 +165,13 @@
         "friday": "6:30 AM - 7:00 PM",
         "saturday": "7:00 AM - 7:00 PM",
         "sunday": "7:00 AM - 7:00 PM"
+      },
+      "ratings": {
+        "wifi": 3,
+        "noise": 4,
+        "comfort": 4,
+        "outlets": 3,
+        "density": 3
       }
     },
     {
@@ -152,6 +194,13 @@
         "friday": "8:00 AM - 7:00 PM",
         "saturday": "8:00 AM - 7:00 PM",
         "sunday": "8:00 AM - 7:00 PM"
+      },
+      "ratings": {
+        "wifi": 4,
+        "noise": 4,
+        "comfort": 4,
+        "outlets": 4,
+        "density": 4
       }
     },
     {
@@ -160,7 +209,7 @@
       "address": "1039 Grant Street SE, Suite C10, Atlanta, GA 30315",
       "website": "https://www.butecoatlanta.com/",
       "phone": "(404) 963-2929",
-      "photoURL": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFCTUlI9JfNfMrcF5n7ZpzkLAiiei9-ubSuyPyHUt9PIM7hAD2z_hiBX68AERpSoZ9BA0rltu4MfVXU3dYktpDGMZ-sNoLDRzfDZMxufdqr93IUfAxqwq8pkNbI6wB55ORkngUS=w408-h322-k-no",
+      "photoURL": "/shops/cs008.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/Buteco/data=!4m2!3m1!1s0x88f50367a1e82a4f:0xe64f0012457c6c6",
       "location": {
         "latitude": 33.7250612,
@@ -174,6 +223,13 @@
         "friday": "11:00 AM - 12:00 AM",
         "saturday": "11:00 AM - 12:00 AM",
         "sunday": "9:00 AM - 4:00 PM"
+      },
+      "ratings": {
+        "wifi": 3,
+        "noise": 4,
+        "comfort": 3,
+        "outlets": 3,
+        "density": 4
       }
     },
     {
@@ -182,7 +238,7 @@
       "address": "33 Peachtree Pl NE, Suite 9, Atlanta, GA 30309",
       "website": "https://www.dancinggoats.com/",
       "phone": "(404) 600-6547",
-      "photoURL": null,
+      "photoURL": "/shops/cs009.jpg",
       "googleMapsUrl": "https://www.google.com/maps/place/Dancing+Goats+Midtown/data=!4m2!3m1!1s0x88f50467f60991b1:0xa2555c058627370d",
       "location": {
         "latitude": 33.7804277,
@@ -196,6 +252,13 @@
         "friday": "6:30 AM - 7:00 PM",
         "saturday": "7:00 AM - 7:00 PM",
         "sunday": "7:00 AM - 7:00 PM"
+      },
+      "ratings": {
+        "wifi": 4,
+        "noise": 3,
+        "comfort": 4,
+        "outlets": 3,
+        "density": 3
       }
     }
   ]

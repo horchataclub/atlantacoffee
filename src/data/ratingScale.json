@@ -1,0 +1,62 @@
+{
+  "min": 1,
+  "max": 5,
+  "note": "Every category is scored so that 1 is worst and 5 is best. Use null for a shop that has not been rated yet.",
+  "categories": {
+    "wifi": {
+      "label": "Wifi",
+      "description": "Quality and strength of the WiFi signal",
+      "levels": {
+        "1": "No WiFi, or it's unusable",
+        "2": "Drops often and is too slow for video calls",
+        "3": "Fine for browsing and email, but video calls struggle",
+        "4": "Fast and reliable, and video calls work",
+        "5": "Excellent, with large uploads and video calls never an issue"
+      }
+    },
+    "outlets": {
+      "label": "Power",
+      "description": "How plentiful and easy to find power outlets are (5 = plentiful)",
+      "levels": {
+        "1": "None available to customers",
+        "2": "A few, usually taken",
+        "3": "Some, if you choose your seat carefully",
+        "4": "Easy to find at most tables",
+        "5": "At nearly every seat"
+      }
+    },
+    "density": {
+      "label": "Crowds",
+      "description": "How crowded it gets (5 = least crowded)",
+      "levels": {
+        "1": "Packed, hard to get a seat",
+        "2": "Busy, with seating limited at peak times",
+        "3": "Moderately busy",
+        "4": "Usually easy to find a seat",
+        "5": "Rarely crowded"
+      }
+    },
+    "comfort": {
+      "label": "Seating",
+      "description": "How comfortable the seating is",
+      "levels": {
+        "1": "Stools only, or very little seating",
+        "2": "Hard chairs, fine for under an hour",
+        "3": "Standard café chairs and tables",
+        "4": "Comfortable chairs, plus some soft seating",
+        "5": "Very comfortable, good for working for hours"
+      }
+    },
+    "noise": {
+      "label": "Noise",
+      "description": "How noisy it gets (5 = quietest)",
+      "levels": {
+        "1": "Very loud, headphones required",
+        "2": "Loud, hard to focus",
+        "3": "Moderate café buzz",
+        "4": "Mostly quiet, with conversation in the background",
+        "5": "Library quiet"
+      }
+    }
+  }
+}

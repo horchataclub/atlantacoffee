@@ -1,0 +1,30 @@
+---
+description: PP Mori is the only typeface; fall back to Helvetica, Arial, sans-serif
+alwaysApply: true
+---
+
+# Typography
+
+PP Mori is the only typeface for this project. Its fallback stack is always `Helvetica, Arial, sans-serif`.
+
+- Define the stack once, as `--font-sans` in `src/tailwind.css`, and let everything inherit it from `body`.
+- Don't add other families (Poppins, Inter, `system-ui`, Google Fonts, etc.), and don't hardcode `font-family` or `font-['...']` on individual elements.
+- Express hierarchy with size, weight, tracking, and color, not a second typeface.
+- When porting from Paper, drop the exported `font-['PPMori-Regular','PP_Mori',system-ui]` classes; the inherited `font-sans` already covers them.
+
+```css
+/* ✅ GOOD: src/tailwind.css */
+@theme {
+  --font-sans: "PP Mori", Helvetica, Arial, sans-serif;
+}
+```
+
+```jsx
+// ❌ BAD: per-element family, or a family from outside the stack
+<p className="font-['PPMori-Regular','PP_Mori',system-ui] text-xs">find your flow state.</p>
+<h3 style={{ fontFamily: "Poppins" }}>Banjo Coffee Co.</h3>
+
+// ✅ GOOD: inherit font-sans, vary weight and size instead
+<p className="text-xs tracking-[0.02em]">find your flow state.</p>
+<h3 className="text-xs font-semibold">Banjo Coffee Co.</h3>
+```

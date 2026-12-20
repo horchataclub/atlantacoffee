@@ -1,0 +1,37 @@
+---
+description: Every button, link, and clickable element needs distinct hover and pressed states, in code and in Paper designs
+alwaysApply: true
+---
+
+# Interactive States
+
+Every interactive element (buttons, links, clickable cards, list rows, icon buttons) must have:
+
+- A **hover** state that visibly differs from the default.
+- A **pressed** state that visibly differs from both default and hover. Pressed should not just repeat the hover style.
+
+Animate state changes with a short transition (~150ms) so they don't snap.
+
+## Code (Tailwind v4)
+
+```jsx
+// ❌ BAD: hover only, nothing happens on press
+<a href="/" className="underline hover:text-white">Home</a>
+
+// ✅ GOOD: hover and pressed are each distinct
+<a href="/" className="underline transition-colors hover:text-white active:text-white/70">Home</a>
+
+<button className="rounded-lg bg-black px-4 py-2 text-white transition
+  hover:bg-neutral-800 active:scale-[0.98] active:bg-neutral-950">
+  Save
+</button>
+```
+
+- For framer-motion elements, use `whileHover` and `whileTap` with different values.
+- Markup inside HTML strings (like the Leaflet popups in `Map.js`) can't use Tailwind classes, so style it with `:hover` and `:active` selectors in `src/tailwind.css`.
+- Clickable non-button elements (e.g. `div`s with `onClick` in `Sidebar.js`) need the same states plus `cursor-pointer`.
+
+## Paper designs
+
+- For every interactive element, design its Default, Hover, and Pressed states side by side, labeled.
+- If the element is a component, expose the state as a prop (`state: "default" | "hover" | "pressed"`) rather than making separate one-off layers.

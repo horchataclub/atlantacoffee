@@ -3,11 +3,46 @@
 @source "./**/*.{js,jsx}";
 @source "../public/index.html";
 
+@custom-variant mobile (@media (width < 48rem));
+
 @theme {
-  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "PP Mori", Helvetica, Arial, sans-serif;
   --color-neutral-03: #cccccc;
   --color-brick-red: #ff5656;
   --color-background: #1D1D1D;
+  --color-card-hover: #262626;
+  --color-foreground-raised: #282828;
+  --color-border: #4b5258;
+  --color-map-infobubble: #121212;
+  --color-map-marker: #ff5656;
+  --radius-lg: 8px;
+  --spacing-4: 16px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* PP Mori has no 500 or 700 cut: medium renders as Regular and bold as ExtraBold. */
+@font-face {
+  font-family: "PP Mori";
+  src: url("./fonts/PPMori-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PP Mori";
+  src: url("./fonts/PPMori-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PP Mori";
+  src: url("./fonts/PPMori-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
 }
 
 @layer base {
@@ -58,8 +93,174 @@
   }
 }
 
+@utility no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 @layer components {
   .btn-gradient {
     background: linear-gradient(214.75deg, #e148e4 17.48%, #e4ad48 83.48%);
   }
+
+  /* A larger hit area than the 12px dot, so it's easy to click. */
+  .shop-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+  }
+
+  .shop-marker:focus-visible {
+    outline: none;
+  }
+
+  /* Transform the dot, not the marker: Mapbox positions the marker with an inline transform. */
+  .shop-marker-dot {
+    position: relative;
+    width: 12px;
+    height: 12px;
+    border-radius: 9999px;
+    background-color: var(--color-map-marker);
+    transition:
+      transform 150ms var(--ease-out),
+      filter 150ms var(--ease-out);
+  }
+
+  .shop-marker-dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background-color: var(--color-map-marker);
+    opacity: 0;
+    pointer-events: none;
+    animation: shop-marker-beacon 2.4s var(--ease-out) var(--beacon-delay, 0s) infinite;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .shop-marker:hover .shop-marker-dot {
+      transform: scale(1.25);
+    }
+  }
+
+  .shop-marker:active .shop-marker-dot {
+    transform: scale(0.9);
+    filter: brightness(0.8);
+  }
+
+  .shop-marker:focus-visible .shop-marker-dot {
+    outline: 2px solid var(--color-neutral-03);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .shop-marker-dot::after {
+      animation-name: shop-marker-beacon-fade;
+    }
+  }
+}
+
+@keyframes shop-marker-beacon {
+  from {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+/* Reduced motion: a soft glow that breathes in place instead of an expanding ring. */
+@keyframes shop-marker-beacon-fade {
+  0%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0.2;
+  }
+}
+
+/* Left unlayered on purpose: mapbox-gl.css is unlayered, so it would beat anything inside @layer. */
+.mapboxgl-popup-content {
+  padding: var(--spacing-4);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-map-infobubble);
+}
+
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-right .mapboxgl-popup-tip {
+  border-bottom-color: var(--color-map-infobubble);
+}
+
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-right .mapboxgl-popup-tip {
+  border-top-color: var(--color-map-infobubble);
+}
+
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+  border-right-color: var(--color-map-infobubble);
+}
+
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip {
+  border-left-color: var(--color-map-infobubble);
+}
+
+/* Keeps long shop names from running under the close button. */
+.mapboxgl-popup-content strong {
+  display: block;
+  padding-right: var(--spacing-4);
+}
+
+.mapboxgl-popup-content a {
+  color: var(--color-neutral-03);
+  text-decoration: underline;
+  transition: color 150ms ease-out;
+}
+
+.mapboxgl-popup-content a:hover {
+  color: #ffffff;
+}
+
+.mapboxgl-popup-content a:active {
+  color: rgb(255 255 255 / 0.6);
+}
+
+/* 24px box centered on the content's first 20px line. The 18px glyph is ~8px wide, so the box is pulled 8px into the padding to line the glyph, not the box, up with the text edge. */
+.mapboxgl-popup-close-button {
+  top: calc(var(--spacing-4) - 2px);
+  right: calc(var(--spacing-4) - 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 6px;
+  font-size: 18px;
+  line-height: 1;
+  color: var(--color-neutral-03);
+  transition:
+    color 150ms ease-out,
+    background-color 150ms ease-out;
+}
+
+.mapboxgl-popup-close-button:hover {
+  color: #ffffff;
+  background-color: rgb(255 255 255 / 0.08);
+}
+
+.mapboxgl-popup-close-button:active {
+  background-color: rgb(255 255 255 / 0.16);
 }
